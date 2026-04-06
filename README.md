@@ -51,7 +51,7 @@ Open in Google Colab: [Colab Link Here](https://colab.research.google.com/drive/
 2. Run the notebook step by step
 3. Use the recommendation cell to get similar anime
 
-## 👨‍💻 Author - Shrikant Bawankule
+## 👨‍💻 Author - Shrisaikumar Sonari
 
 
 
